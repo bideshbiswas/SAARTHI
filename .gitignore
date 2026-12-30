@@ -1,0 +1,7 @@
+# Deny everything by default
+/*
+
+# Explicitly approved public files
+!/.gitignore
+!/README.md
+!/LICENSE
